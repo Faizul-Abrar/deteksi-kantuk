@@ -1,0 +1,10 @@
+# Folder yang tidak diunggah ke GitHub
+dataset/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
